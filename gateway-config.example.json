@@ -1,0 +1,12 @@
+{
+  "mcp": {
+    "servers": {
+      "mailerlite": {
+        "url": "https://mcp.mailerlite.com/mcp",
+        "transport": "streamable-http",
+        "enabled": true,
+        "auth": "oauth"
+      }
+    }
+  }
+}

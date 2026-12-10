@@ -1,0 +1,28 @@
+{
+  "id": "mailerlite",
+  "name": "MailerLite",
+  "description": "Official MailerLite MCP access for Gateway users through one shared organization OAuth connection.",
+  "version": "0.2.1",
+  "skills": [
+    "./skills/mailerlite-mcp"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "mcpServers": {
+    "mailerlite": {
+      "url": "https://mcp.mailerlite.com/mcp",
+      "transport": "streamable-http",
+      "enabled": true,
+      "auth": "oauth"
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": []
+  }
+}

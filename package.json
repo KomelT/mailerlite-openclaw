@@ -1,0 +1,25 @@
+{
+  "name": "@komelt/mailerlite",
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Official MailerLite MCP and skill with an administrator-authorized shared connection",
+  "files": [
+    "assets",
+    "dist",
+    "skills",
+    "README.md",
+    "gateway-config.example.json",
+    "openclaw.plugin.json"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.6"
+    },
+    "build": {
+      "openclawVersion": "2026.12.6"
+    }
+  }
+}
