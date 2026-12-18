@@ -1,6 +1,6 @@
 {
   "name": "@komelt/mailerlite",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "Official MailerLite MCP and skill with an administrator-authorized shared connection",
   "files": [

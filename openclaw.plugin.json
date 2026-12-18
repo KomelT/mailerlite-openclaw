@@ -2,7 +2,7 @@
   "id": "mailerlite",
   "name": "MailerLite",
   "description": "Official MailerLite MCP access for Gateway users through one shared organization OAuth connection.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "skills": [
     "./skills/mailerlite-mcp"
   ],
