@@ -1,7 +1,7 @@
 ---
 name: mailerlite-mcp
 description: "Use the organization's shared MailerLite MCP connection to read and manage subscribers and campaigns, or send only after a preview and explicit confirmation."
-version: 0.2.3
+version: 0.2.4
 ---
 
 # MailerLite

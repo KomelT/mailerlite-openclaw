@@ -1,0 +1,5 @@
+services:
+  gateway:
+    image: ${ML_IMAGE:-mailerlite-test:2026.12.20}
+    network_mode: none
+    entrypoint: [sh, /tmp/probe.sh]

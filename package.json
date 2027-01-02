@@ -1,8 +1,14 @@
 {
   "name": "@komelt/mailerlite",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "type": "module",
   "description": "Official MailerLite MCP and skill with an administrator-authorized shared connection",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pack:check": "node --test test/pack.test.mjs",
+    "verify": "node --check dist/index.js && node --check test/integration/model.cjs && node --check test/integration/provider.cjs && npm test",
+    "test:integration": "sh test/integration/run.sh"
+  },
   "files": [
     "assets",
     "dist",
